@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$UMMA - Token Comunitario Islámico</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background: #000; color: #fff; overflow-x: hidden; }
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('data:image/jpeg;base64,...') center/cover; /* Reemplaza con tu imagen base64 o URL */
+            height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative;
+        }
+        .hero::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle, rgba(0,255,0,0.1) 0%, transparent 70%); }
+        .logo { width: 200px; height: 200px; background: gold; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 3em; color: #000; margin-bottom: 20px; box-shadow: 0 0 30px gold; animation: glow 2s infinite alternate; }
+        @keyframes glow { from { box-shadow: 0 0 20px gold; } to { box-shadow: 0 0 50px lime; } }
+        h1 { font-size: 3em; margin: 0 0 20px; text-shadow: 2px 2px 4px #000; }
+        .manifesto { max-width: 800px; padding: 40px; line-height: 1.6; font-size: 1.2em; background: rgba(0,0,0,0.7); border-left: 5px solid gold; margin: 20px; }
+        nav { position: fixed; top: 0; width: 100%; background: rgba(0,0,0,0.9); padding: 10px 0; z-index: 100; }
+        nav ul { list-style: none; display: flex; justify-content: center; margin: 0; padding: 0; }
+        nav li { margin: 0 20px; }
+        nav a { color: lime; text-decoration: none; font-weight: bold; }
+        section { padding: 80px 20px; text-align: center; }
+        .charts { background: #111; }
+        .coins { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .coin { width: 80px; height: 80px; background: gold; border-radius: 50%; box-shadow: 0 0 20px gold; }
+        footer { background: #111; padding: 20px; text-align: center; font-size: 0.9em; }
+        @media (max-width: 768px) { h1 { font-size: 2em; } .manifesto { margin: 10px; padding: 20px; font-size: 1em; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#manifesto">Manifiesto</a></li>
+            <li><a href="#charts">Gráficos</a></li>
+            <li><a href="#buy">$UMMA</a></li>
+        </ul>
+    </nav>
+    <section id="hero" class="hero">
+        <div class="logo">🪙</div>
+        <h1>$UMMA</h1>
+    </section>
+    <section id="manifesto">
+        <div class="manifesto">
+            <p>Un movimiento libre, orgánico e impulsado por la comunidad. Un token construido sobre la confianza, la paciencia y la convicción real.</p>
+            <p>Este es un proyecto criptográfico a largo plazo basado en el respeto, la confianza y el crecimiento colectivo. $UMMA representa la fuerza de la comunidad islámica.</p>
+            <p>Estamos construyendo con visión a largo plazo, enfocándonos en la sostenibilidad, la confianza y el crecimiento orgánico. Proteger a la comunidad y el gráfico es prioritario sobre exposición rápida o pumps a corto plazo.</p>
+            <p>Entrada responsable de capital. Sin inflaciones artificiales. $UMMA no es para todos; es intencional. Para quienes saben que el verdadero valor se construye lento, visible y colectivo.</p>
+            <p>El objetivo: generar confianza donde escasea. El precio depende de la creencia. La creencia no depende del precio.</p>
+        </div>
+    </section>
+    <section id="charts" class="charts">
+        <h2>Gráficos & Crecimiento</h2>
+        <div class="coins">
+            <div class="coin"></div>
+            <div class="coin"></div>
+            <div class="coin"></div>
+        </div>
+        <p>Aquí integra TradingView para charts reales.</p>
+    </section>
+    <footer>
+        <p>&copy; 2026 $UMMA. Comunidad primero. CA: [tu contract address]</p>
+    </footer>
+</body>
+</html>
